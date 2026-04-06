@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>dom manipulation 2</title>
+    <link rel="stylesheet" href="dom.css">
+</head>
+<body>
+    <h1>secret message</h1>
+    <p id="message">this is a hidden message</p>
+    <button id="togglebtn" onclick="toggleMessage()">hide message</button>
+
+    <button onclick="changeBackground()">dark/light mode</button>
+
+
+    <script>
+        let isVisible=true
+        function toggleMessage(){
+            let message=document.getElementById("message")
+            let button=document.getElementById("togglebtn")
+            if(isVisible==true){
+            message.style.display="none"
+            button.innerHTML="show message"
+            isVisible=false
+            }else{
+                message.style.display="block"
+                button.innerHTML="hide message"
+                isVisible=true
+            }
+    
+        }
+        let isDark=false
+        function changeBackground(){
+            let body=document.body
+            if(isDark==false){
+                body.style.backgroundColor="black"
+                body.style.color="white"
+                isDark=true
+        
+            }else{
+                body.style.backgroundColor="white"
+                body.style.color="black"
+                isDark=false
+            }
+        }
+    </script>
+</body>
+</html>

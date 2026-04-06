@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom manipulation</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <h1 id="title">hello world</h1>
+    <button onclick="changeText()">click me!</button>
+
+
+<h2 id="counter">0</h2>    
+<button onclick="increaseCount()">increase count</button>
+
+    <script>
+        function changeText(){
+            let element=document.getElementById("title")
+            element.innerHTML="this text has been altered"
+        }
+        let count=0
+        function increaseCount(){
+            count=count+1
+            let counterElement=document.getElementById("counter")
+            counterElement.innerHTML=count
+        }
+    </script>
+</body>
+</html>
